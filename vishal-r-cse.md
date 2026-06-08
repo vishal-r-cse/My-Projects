@@ -19,4 +19,4 @@
 - Open Source Projects
 
 📫 Connect with Me:
-- LinkedIn: Your LinkedIn URL
+- LinkedIn: https://www.linkedin.com/in/vishal-r-cse
